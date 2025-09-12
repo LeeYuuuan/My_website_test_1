@@ -1,0 +1,37 @@
+---
+title: "Copyright & Terms"
+---
+
+**© 2025–present Liyuan.**
+
+### License summary
+
+- **Original content (text, notes, figures)** on this site is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.  
+  You may copy, share, remix, and use commercially **with attribution**.
+  - Link: https://creativecommons.org/licenses/by/4.0/
+  - Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+- **Small code snippets** in pages are licensed under the **MIT License**, unless otherwise noted.
+  - MIT: included in the repository `LICENSE` file.
+
+### Attribution
+
+When reusing material, please attribute like this (or similar):
+
+> “*{Page Title}*” by **Liyuan**, available at {URL}, licensed under **CC BY 4.0**.
+
+If you adapt/translate, indicate changes: “Adapted from …”.
+
+### Third-party materials
+
+This site may quote or reference third-party works (papers, books, web pages, figures, datasets).  
+**Those items remain under their original copyright/licenses** and are **not** covered by CC BY unless explicitly stated.  
+I aim to include only limited excerpts for scholarship/research with citation and a link to the official source (e.g., DOI/publisher page).  
+If you are a rights holder and have concerns, contact **lzhang51@charlotte.edu** and I will review/remove as appropriate.
+
+> I do **not** host paywalled/full-text PDFs unless permitted by their license. When in doubt, I link to the official source.
+
+### Disclaimers
+
+This site and its contents are provided **“as is”**, without warranties or liability of any kind.  
+Views are my own and may change without notice. Using any information is at your own risk.

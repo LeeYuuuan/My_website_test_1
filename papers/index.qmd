@@ -1,0 +1,36 @@
+---
+title: "Papers"
+sidebar: ml
+page-navigation: true
+---
+
+# Overview
+
+Links and short notes on papers I’m collecting. You’ll find paper links, quick summaries, and sometimes small code snippets.
+
+Use **Browse All** for a single table with filters, or jump into a category below.
+
+## Categories
+
+::: {.grid .papers-cards}
+::: {.card}
+**ML & DL**  
+Classical ML, architectures & training, and applications.  
+[Open »](ml/index.qmd)
+:::
+::: {.card}
+**Reinforcement Learning**  
+Algorithms and applications.  
+[Open »](rl/index.qmd)
+:::
+::: {.card}
+**Generative AI**  
+GAN / VAE / Diffusion, RL bridges, and applications.  
+[Open »](generative/index.qmd)
+:::
+::: {.card}
+**Communications**  
+Drones vs non-drone; resource management via RL/DL/classic.  
+[Open »](communications/index.qmd)
+:::
+:::

@@ -1,0 +1,111 @@
+[
+  {
+    "objectID": "legal/index.html",
+    "href": "legal/index.html",
+    "title": "Copyright & Terms",
+    "section": "",
+    "text": "© 2025–present Liyuan.\n\nLicense summary\n\nOriginal content (text, notes, figures) on this site is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).\nYou may copy, share, remix, and use commercially with attribution.\n\nLink: https://creativecommons.org/licenses/by/4.0/\nLegal code: https://creativecommons.org/licenses/by/4.0/legalcode\n\nSmall code snippets in pages are licensed under the MIT License, unless otherwise noted.\n\nMIT: included in the repository LICENSE file.\n\n\n\n\nAttribution\nWhen reusing material, please attribute like this (or similar):\n\n“{Page Title}” by Liyuan, available at {URL}, licensed under CC BY 4.0.\n\nIf you adapt/translate, indicate changes: “Adapted from …”.\n\n\nThird-party materials\nThis site may quote or reference third-party works (papers, books, web pages, figures, datasets).\nThose items remain under their original copyright/licenses and are not covered by CC BY unless explicitly stated.\nI aim to include only limited excerpts for scholarship/research with citation and a link to the official source (e.g., DOI/publisher page).\nIf you are a rights holder and have concerns, contact lzhang51@charlotte.edu and I will review/remove as appropriate.\n\nI do not host paywalled/full-text PDFs unless permitted by their license. When in doubt, I link to the official source.\n\n\n\nDisclaimers\nThis site and its contents are provided “as is”, without warranties or liability of any kind.\nViews are my own and may change without notice. Using any information is at your own risk."
+  },
+  {
+    "objectID": "guides/rl/dqn.html",
+    "href": "guides/rl/dqn.html",
+    "title": "Deep Q-Networks",
+    "section": "",
+    "text": "Brief intro to DQN",
+    "crumbs": [
+      "Deep Q-Networks"
+    ]
+  },
+  {
+    "objectID": "guides/rl/qlearning.html",
+    "href": "guides/rl/qlearning.html",
+    "title": "Q-learning",
+    "section": "",
+    "text": "Brief intro to tabular Q-learning, update rule, and convergence notes…",
+    "crumbs": [
+      "Q-learning"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Website",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "papers/browse.html",
+    "href": "papers/browse.html",
+    "title": "Browse All Papers",
+    "section": "",
+    "text": "Use the filters to narrow down papers across all categories.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nTitle\nyear\nvenue\ntopics\nstatus\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "papers/index.html",
+    "href": "papers/index.html",
+    "title": "Papers",
+    "section": "",
+    "text": "Links and short notes on papers I’m collecting. You’ll find paper links, quick summaries, and sometimes small code snippets.\nUse Browse All for a single table with filters, or jump into a category below.\n\n\n\n\nML & DL\nClassical ML, architectures & training, and applications.\nOpen »\n\n\nReinforcement Learning\nAlgorithms and applications.\nOpen »\n\n\nGenerative AI\nGAN / VAE / Diffusion, RL bridges, and applications.\nOpen »\n\n\nCommunications\nDrones vs non-drone; resource management via RL/DL/classic.\nOpen »",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "papers/index.html#categories",
+    "href": "papers/index.html#categories",
+    "title": "Papers",
+    "section": "",
+    "text": "ML & DL\nClassical ML, architectures & training, and applications.\nOpen »\n\n\nReinforcement Learning\nAlgorithms and applications.\nOpen »\n\n\nGenerative AI\nGAN / VAE / Diffusion, RL bridges, and applications.\nOpen »\n\n\nCommunications\nDrones vs non-drone; resource management via RL/DL/classic.\nOpen »",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "papers/ml/index.html",
+    "href": "papers/ml/index.html",
+    "title": "Machine Learning",
+    "section": "",
+    "text": "RL algorithms & applications (DQN/PG/AC, model-based, offline, IL, MARL, safe RL…)"
+  },
+  {
+    "objectID": "papers/rl/index.html",
+    "href": "papers/rl/index.html",
+    "title": "Reinforcement Learning",
+    "section": "",
+    "text": "RL algorithms & applications (DQN/PG/AC, model-based, offline, IL, MARL, safe RL…)"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "This site is built for personly use, mainly for resarch."
+  },
+  {
+    "objectID": "guides/rl/index.html",
+    "href": "guides/rl/index.html",
+    "title": "RL — Introduction",
+    "section": "",
+    "text": "Overview\nCurated reinforcement learning guides and algorithm write-ups.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nQ-learning\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDeep Q-Networks\n\n\n\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "CONTENT-LICENSE.html",
+    "href": "CONTENT-LICENSE.html",
+    "title": "Biu Biu Biu~",
+    "section": "",
+    "text": "Content License (non-code)\nExcept where otherwise noted, all original text and figures on this site are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).\nYou may reuse the content (including commercial use) provided you give appropriate credit, provide a link to the license, and indicate if changes were made. See: https://creativecommons.org/licenses/by/4.0/\nThird-party materials quoted or referenced here remain under their own copyright/licenses and are not covered by CC BY unless explicitly stated."
+  },
+  {
+    "objectID": "guides/ml/index.html",
+    "href": "guides/ml/index.html",
+    "title": "ML — Introduction",
+    "section": "",
+    "text": "Overview\nCurated Machine Learning guides and algorithm write-ups.\n\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "ML — Introduction"
+    ]
+  }
+]

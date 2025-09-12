@@ -1,0 +1,16 @@
+/* css styles */
+/* --- Papers home cards --- */
+.papers-cards.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* 每张卡至少 240px，自动换行 */
+  gap: 1rem;
+  align-items: stretch;
+}
+.papers-cards .card {
+  padding: 1rem;
+  border: 1px solid var(--quarto-border-color);
+  border-radius: .5rem;
+  box-shadow: var(--bs-card-box-shadow, 0 0.125rem 0.25rem rgba(0,0,0,.075));
+}
+.papers-cards .card p { margin: .25rem 0 0; }
+.papers-cards .card a { margin-top: .5rem; display: inline-block; }

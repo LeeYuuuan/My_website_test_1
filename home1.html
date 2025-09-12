@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Liyuan Notes</title>
+  <meta name="description" content="Personal notes homepage for research, meetings, and learning." />
+  <style>
+    :root{
+      --bg: #0b0c0f;
+      --panel:#11131a;
+      --text:#e6e8ee;
+      --muted:#a7adbb;
+      --brand:#7c9cff;
+      --accent:#31d0aa;
+      --border:#222635;
+      --card:#0f1117;
+    }
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#ffffff; --panel:#f7f8fb; --text:#0e1116; --muted:#4b5565; --brand:#2f55d4; --accent:#0ea5a0; --border:#e6e8ee; --card:#ffffff;
+      }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji; background:var(--bg); color:var(--text)}
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1040px; padding:0 20px; margin:0 auto}
+    header{position:sticky; top:0; z-index:20; backdrop-filter:saturate(180%) blur(10px); background:color-mix(in oklab, var(--bg) 85%, transparent); border-bottom:1px solid var(--border)}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:12px 0}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:700}
+    .brand .logo{width:28px; height:28px; border-radius:8px; background:linear-gradient(135deg, var(--brand), var(--accent)); box-shadow:0 2px 10px color-mix(in oklab, var(--brand) 60%, transparent)}
+    .navlinks{display:flex; gap:18px; align-items:center}
+    .navlinks a{color:var(--text); opacity:.9}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border:1px solid var(--border); border-radius:12px; background:var(--panel); color:var(--text)}
+    .btn:hover{border-color:color-mix(in oklab, var(--brand) 40%, var(--border)); text-decoration:none}
+    .hero{padding:56px 0 28px; border-bottom:1px dashed var(--border); background:radial-gradient(800px 300px at 20% -10%, color-mix(in oklab, var(--brand) 10%, transparent), transparent), radial-gradient(800px 260px at 90% 0%, color-mix(in oklab, var(--accent) 10%, transparent), transparent)}
+    .hero h1{font-size:40px; line-height:1.15; margin:0 0 12px}
+    .hero p{color:var(--muted); margin:0 0 16px}
+    .grid{display:grid; gap:18px}
+    @media (min-width:860px){.grid{grid-template-columns:1.3fr .7fr}}
+    .card{background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px}
+    .card h3{margin:0 0 8px; font-size:18px}
+    .list{margin:10px 0 0; padding:0; list-style:none}
+    .list li{padding:10px 0; border-top:1px dashed var(--border)}
+    .tag{display:inline-block; font-size:12px; padding:2px 8px; border:1px solid var(--border); border-radius:999px; color:var(--muted)}
+    section{padding:28px 0}
+    section h2{margin:0 0 12px; font-size:24px}
+    footer{border-top:1px solid var(--border); padding:24px 0; color:var(--muted)}
+    pre{background:var(--panel); border:1px solid var(--border); padding:12px; border-radius:12px; overflow:auto}
+    code{font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace}
+    /* mobile menu */
+    .menu-btn{display:none}
+    @media (max-width:720px){
+      .navlinks{display:none}
+      .menu-btn{display:inline-flex}
+      .mobile{display:none; padding:10px 0 16px; border-top:1px solid var(--border)}
+      .mobile a{display:block; padding:8px 0}
+      header.open .mobile{display:block}
+    }
+  </style>
+  <!-- MathJax for LaTeX equations -->
+  <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header id="site-header">
+    <div class="container nav">
+      <div class="brand"><div class="logo"></div><span>Liyuan Notes</span></div>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#recent">Recent</a>
+        <a href="#meetings">Meetings</a>
+        <a href="#research">Research</a>
+        <button id="toggle-theme" class="btn" title="切换深浅色">🌓 <span class="hide-sm">Theme</span></button>
+      </nav>
+      <button class="btn menu-btn" id="menu">☰ 菜单</button>
+    </div>
+    <div class="container mobile" id="mobileNav">
+      <a href="#about">About</a>
+      <a href="#recent">Recent</a>
+      <a href="#meetings">Meetings</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container grid">
+        <div>
+          <h1>👋 嗨，我是 Liyuan</h1>
+          <p>这是我的个人笔记主页：强化学习、多无人机协作、信号处理，以及日常会议纪要与研究进展。</p>
+          <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:10px">
+            <a class="btn" href="#recent">📒 最近笔记</a>
+            <a class="btn" href="#meetings">🗓️ 会议纪要</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>今日小工具</h3>
+          <p class="tag">公式示例</p>
+          <p>策略梯度：$\nabla_\theta J(\theta) = \mathbb{E}\left[\sum_t \nabla_\theta \log \pi_\theta(a_t\mid s_t)\, R\right]$</p>
+          <p class="tag">代码示例</p>
+          <pre><code>def f1(p, r):
+    return 2 * p * r / (p + r)
+</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <h2>About</h2>
+      <div class="card">
+        <p>UNC Charlotte 研究生，方向：<strong>强化学习</strong>（多无人机协同覆盖、能效优化）、<strong>信号处理</strong>、<strong>通信</strong>。本站作为入口，后续可跳转到更系统的“书籍式”科研笔记站点。</p>
+      </div>
+    </section>
+
+    <section id="recent" class="container">
+      <h2>Recent Notes（最近更新）</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <article class="card">
+          <h3>🧠 PPO 实验记录</h3>
+          <p class="muted">迭代超参、熵系数、GAE λ 的影响与对比图。</p>
+          <a href="#" class="tag">RL</a>
+        </article>
+        <article class="card">
+          <h3>📡 采样定理 & 频域别名</h3>
+          <p class="muted">从时域采样推导到频域冲激串，含图示。</p>
+          <a href="#" class="tag">DSP</a>
+        </article>
+        <article class="card">
+          <h3>🧾 会议：9/06 周会</h3>
+          <p class="muted">数据清洗方案与评估指标（F1 / AUC）。</p>
+          <a href="#" class="tag">Meeting</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="meetings" class="container">
+      <h2>Meetings（会议纪要）</h2>
+      <div class="card">
+        <ul class="list">
+          <li><strong>2025-09-06</strong> · 周会：缺失值处理、特征工程文档、下周汇报分工。</li>
+          <li><strong>2025-09-01</strong> · 讨论：多无人机覆盖奖励函数的平衡项设计。</li>
+          <li><strong>2025-08-28</strong> · 讨论：Quarto/Sphinx/MkDocs 选型与私有托管策略。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="research" class="container">
+      <h2>Research Areas</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <div class="card">
+          <h3>多无人机协同覆盖</h3>
+          <p>自定义环境、覆盖半径、通信半径、奖励结构、平衡惩罚与 PPO/SAC 对比。</p>
+        </div>
+        <div class="card">
+          <h3>扩散模型 + 强化学习</h3>
+          <p>Decision Diffuser / RL-Diffusion 在网络优化与路径规划中的应用与挑战。</p>
+        </div>
+        <div class="card">
+          <h3>信号处理 / 通信</h3>
+          <p>采样定理、Z 变换、卷积与系统分析、调制与解调。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© <span id="y"></span> Liyuan Zhang · <a href="#contact">Contact</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // year
+    document.getElementById('y').textContent = new Date().getFullYear()
+    // mobile menu toggle
+    const header = document.getElementById('site-header')
+    document.getElementById('menu').addEventListener('click', ()=>{
+      header.classList.toggle('open')
+    })
+    // theme toggle (light/dark)
+    const btn = document.getElementById('toggle-theme')
+    let manual = false
+    btn.addEventListener('click', ()=>{
+      manual = true
+      const isDark = document.documentElement.dataset.theme === 'dark'
+      document.documentElement.dataset.theme = isDark ? 'light' : 'dark'
+      applyTheme()
+    })
+    function applyTheme(){
+      const t = document.documentElement.dataset.theme
+      if(!t){ document.documentElement.removeAttribute('style'); return }
+      if(t==='dark'){
+        document.documentElement.style.setProperty('--bg','#0b0c0f')
+        document.documentElement.style.setProperty('--panel','#11131a')
+        document.documentElement.style.setProperty('--text','#e6e8ee')
+        document.documentElement.style.setProperty('--muted','#a7adbb')
+        document.documentElement.style.setProperty('--brand','#7c9cff')
+        document.documentElement.style.setProperty('--accent','#31d0aa')
+        document.documentElement.style.setProperty('--border','#222635')
+        document.documentElement.style.setProperty('--card','#0f1117')
+      } else {
+        document.documentElement.style.setProperty('--bg','#ffffff')
+        document.documentElement.style.setProperty('--panel','#f7f8fb')
+        document.documentElement.style.setProperty('--text','#0e1116')
+        document.documentElement.style.setProperty('--muted','#4b5565')
+        document.documentElement.style.setProperty('--brand','#2f55d4')
+        document.documentElement.style.setProperty('--accent','#0ea5a0')
+        document.documentElement.style.setProperty('--border','#e6e8ee')
+        document.documentElement.style.setProperty('--card','#ffffff')
+      }
+    }
+  </script>
+</body>
+</html>

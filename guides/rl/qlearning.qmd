@@ -1,0 +1,6 @@
+---
+title: "Q-learning"
+weight: 10
+---
+
+Brief intro to tabular Q-learning, update rule, and convergence notes…

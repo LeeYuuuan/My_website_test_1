@@ -1,0 +1,86 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Biu Biu Biu~"
+  navbar:
+    left:
+      - text: Menu
+        menu:
+          - text: Home
+            href: index.qmd
+          - text: Notes
+            href: notes/index.qmd
+      # New: top-level Guides with sub-areas
+      - text: Guides
+        menu:
+          - text: RL
+            href: guides/rl/index.qmd
+          - text: ML
+            href: guides/ml/index.qmd
+          - text: Math
+            href: guides/math/index.qmd
+      - text: Papers
+        menu:
+          - href: papers/index.qmd
+            text: Overview
+          - href: papers/browse.qmd
+            text: Browse All
+          - href: papers/ml/index.qmd
+            text: Machine Learning
+          - href: papers/rl/index.qmd
+            text: Reinforcement Learning
+          - href: papers/generative/index.qmd
+            text: Generative AI
+          - href: papers/communications/index.qmd
+            text: Communications
+
+        
+
+  sidebar:
+    
+    - id: guides-rl
+      title: "RL Guides"
+      contents:
+        - text: Overview
+          href: guides/rl/index.qmd
+        - guides/rl/qlearning.qmd
+        - guides/rl/dqn.qmd
+
+    - id: guides-ml
+      title: "ML Guides"
+      contents:
+        - guides/ml/index.qmd
+    - id: guides-math
+      title: "Math Guides"
+      contents:
+        - guides/math/index.qmd
+
+    - id: papers
+      title: "Papers"
+      style: docked
+      collapse-level: 2
+      contents:
+        - text: Overview
+          href: papers/index.qmd 
+        
+
+
+
+    
+
+  page-footer:
+    left: "© 2025–present Liyuan — Content: CC BY 4.0; Code snippets: MIT."
+    right: "[Copyright & Terms](/legal/)"
+
+
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-copy: true
+    css: [assets/styles.css]
+    anchor-sections: true   #（可选）在标题旁显示小锚点图标
+

@@ -1,0 +1,15 @@
+---
+title: "Browse All Papers"
+sidebar: papers
+listing:
+  contents:
+    - "**/*.qmd"
+    - "!index.qmd"
+    - "!browse.qmd"
+  type: table
+  sort: "year desc, title asc"
+  fields: [title, year, venue, topics, status]
+  filter-ui: [topics, year, status]
+---
+
+Use the filters to narrow down papers across all categories.
